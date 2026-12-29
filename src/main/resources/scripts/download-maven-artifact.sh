@@ -116,11 +116,6 @@ cat > $MAVEN_SETTINGS_FILE << EOF
           <id>ossrh</id>
           <url>https://oss.sonatype.org/content/repositories/public</url>
       </repository>
-      <repository>
-          <id>mks-repo</id>
-          <name>Mekom Solutions Maven repository</name>
-          <url>https://nexus.mekomsolutions.net/repository/maven-public</url>
-      </repository>
     </repositories>
       <id>openmrs</id>
     </profile>
